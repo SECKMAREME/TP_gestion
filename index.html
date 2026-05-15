@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/bootstrap.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="text-center text-uppercase text-primary">Gestion contact</h1>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-header">Ajout Contact</div>
+            <div class="card-body">
+              <form action="">
+                <input type="text" id="indice" hidden>
+                <div class="form-group">
+                  <label for="">Prenom</label>
+                  <input type="text" name="prenom" id="prenom" class="form-control"/>
+                </div>
+                <div class="form-group">
+                  <label for="">Nom</label>
+                  <input type="text" name="nom" id="nom" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label for="">Telephone</label>
+                  <input
+                    type="tel"
+                    name="telephone"
+                    id="tel"
+                    class="form-control"
+                  />
+                </div>
+                <div class="mt-2">
+                  <button class="btn btn-success btn-sm" type="button" id="btn-add" style="background-color:  rgb(87, 148, 239); border-radius: 10px;">Ajouter</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <input type="text" id="recherche" placeholder="Rechercher un mot"  oninput="rechercher()" style="margin-left: 74%; border-radius: 10px; padding: 6px;">
+           <table class="table table-bordered" style="margin-top: 10px;">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Prenom</th>
+                <th>Nom</th>
+                <th>Telephone</th>
+                <th>action</th>
+              </tr>
+            </thead>
+            <tbody id="liste_contact">
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="d-flex justify-content-center align-items-center gap-3 mt-2">
+      <button class="btn btn-primary btn-sm" id="btnPrec" onclick="changerPage(-1) "style="background-color: brown; color: white; border-radius: 10px;"> <= Précédent </button>
+      <span id="pageInfo" class="fw-bold"></span>
+      <button class="btn btn-primary btn-sm" id="btnSuiv" onclick="changerPage(1) "style="background-color: brown; color: white; border-radius: 10px;"> Suivant => </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
